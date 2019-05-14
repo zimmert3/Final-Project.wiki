@@ -26,3 +26,10 @@
 ![IMG_9974](https://user-images.githubusercontent.com/33844817/57664817-94637b00-75c7-11e9-8a36-76d07bf4965e.jpg)
 
 * The two code segments in this Github run on separate Arduinos. Together they allow for the full functionality of the project. 
+
+--- Problems Found ---
+* This project runs on 2 Arduinos because the pull up counter code seemed to interfere with the heart rate monitor code. This issue could have been solved given more time and research into implementing the required functions on the same Arduino.
+* The ultrasonic sensor began to stay triggered after detecting motion in front of it. Even after switchng out the sensor, this problem would still occasionally and unpredictably occur. I was able to fix it by moving my hand in front of it from a farther distance (a distance that it detected as too far to be a pull up). Putting an object behind the sensor at a far distance seemed to solve this problem because the sensor would detect it as something too far away to be a pull up and reset itself. 
+* The heart rate sensor sometimes threw very incorrect values, but it ususally stabled out after a minute or two. This is likely due to the relatively cheap nature of the sensor. 
+
+--- Cost ---
