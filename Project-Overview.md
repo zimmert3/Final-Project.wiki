@@ -1,11 +1,9 @@
 --- Overview ---
-* This project allows the user to see a recorded number for the number of pull ups they've done. A push button can be pressed to reset the pull up counter and time tracker. The max number of pull ups the user has done will be recorded and saved even when the reset button is pressed. An LED will also light when the user has done a pull up. This will show the user when they've reached a full pull up and prevent them from doing pull ups that aren't high enough. This will promote proper form pull ups because it won't count pull ups that are not high enough.
-![pullupcounter (2)](https://user-images.githubusercontent.com/33844817/57731053-cfb58680-7667-11e9-88aa-33c2b6e2a848.JPG)
-
-
-
+* This project allows the user to see the recorded number of pull ups they've done. It also records and displays the time since the user started doing pull ups. A push button can be pressed to reset the pull up counter and time tracker. The max number of pull ups the user has done will be recorded and saved, even when the reset button is pressed. An LED will also light when the user has done a pull up. This will show the user when they've reached a full pull up and prevent them from doing pull ups that aren't high enough. This will promote proper form pull ups because it won't count pull ups that are not high enough.
 * This project also monitors the users heart rate. It displays the users heart rate on an LCD display and if the user's heart rate goes too high, it will sound an alarm to warn the user. This should keep users safe from over-exertion. 
+![pullupcounter (2)](https://user-images.githubusercontent.com/33844817/57731053-cfb58680-7667-11e9-88aa-33c2b6e2a848.JPG)
 ![heartrate (2)](https://user-images.githubusercontent.com/33844817/57731101-e956ce00-7667-11e9-9e89-cf31dd72d0bf.JPG)
+
 
 --- Components used ---
 * Arduino mega
@@ -20,7 +18,7 @@
 * Heart rate sensor
 
 --- Design ---
-* For this project, 2 Arduinos were used. This is because the heart rate monitor needs to be constantly checking for a heart beat. The code for the pull up counting seemed to interfere with the heart rate monitor code. Given more time, this problem could have been solved without needing 2 arduinos.
+* For this project, 2 Arduinos were used. This is because the heart rate monitor needs to be constantly checking for a heart beat. The code for the pull up counting seemed to interfere with the heart rate monitor code. Given more time, this problem could have been solved to avoid needing 2 arduinos.
 * For the pull up counter, the ultrasonic sensor is coded to detect when something is close in front of it. When it does this, it increments a pull up variable. The max pull up variable is updated anytime the pull up counter surpasses the current max. The push button resets the pull up counter but not the max. Time is also kept using the Arduino millis() function. When the reset push button is pressed, the current millis() time is recorded in a variable and then subtracted from the time. This solved the problem of resetting the time, since there is no way to reset the millis() function. All the values are displayed onto an LCD, and an LED lights when the ultrasonic sensor detects a pull up to alert the user that a pull up has been reached.
 * The ultrasonic sensor would be positioned at the top of the pull up bar and angled so that it only triggers when the user's head reaches the correct height for a pull up
 
