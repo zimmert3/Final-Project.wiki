@@ -5,4 +5,4 @@
 
 
 * This project also monitors the users heart rate. It displays the users heart rate on an LCD display and if the user's heart rate goes too high, it will sound an alarm to warn the user. This should keep users safe from over-exertion. 
-![IMG_9971](https://user-images.githubusercontent.com/33844817/57664189-2d44c700-75c5-11e9-8ef6-9fd886595956.JPG)
+![IMG_9968](https://user-images.githubusercontent.com/33844817/57664228-52d1d080-75c5-11e9-8e59-fe2c93697924.JPG)
