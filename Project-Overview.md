@@ -5,7 +5,7 @@
 
 
 * This project also monitors the users heart rate. It displays the users heart rate on an LCD display and if the user's heart rate goes too high, it will sound an alarm to warn the user. This should keep users safe from over-exertion. 
-![IMG_9968](https://user-images.githubusercontent.com/33844817/57664228-52d1d080-75c5-11e9-8e59-fe2c93697924.JPG)
+![heartrate (2)](https://user-images.githubusercontent.com/33844817/57731101-e956ce00-7667-11e9-9e89-cf31dd72d0bf.JPG)
 
 --- Components used ---
 * Arduino mega
