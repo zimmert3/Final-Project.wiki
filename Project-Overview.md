@@ -6,3 +6,24 @@
 
 * This project also monitors the users heart rate. It displays the users heart rate on an LCD display and if the user's heart rate goes too high, it will sound an alarm to warn the user. This should keep users safe from over-exertion. 
 ![IMG_9968](https://user-images.githubusercontent.com/33844817/57664228-52d1d080-75c5-11e9-8e59-fe2c93697924.JPG)
+
+--- Components used ---
+* Arduino mega
+* Arduino uno
+* Ultrasonic sensor
+* LEDs
+* Resistors
+* Push button
+* Piezo 
+* potentiometer 
+* 2 LCD displays
+* Heart rate sensor
+
+--- Design ---
+* For this project, 2 Arduinos were used. This is because the heart rate monitor needs to be constantly checking for a heart beat. The code for the pull up counting seemed to interfere with the heart rate monitor code. Given more time, this problem could have been solved without needing 2 arduinos.
+* For the pull up counter, the ultrasonic sensor is coded to detect when something is close in front of it. When it does this, it increments a pull up variable. The max pull up variable is updated anytime the pull up counter surpasses the current max. The push button resets the pull up counter but not the max. Time is also kept using the Arduino millis() function. When the reset push button is pressed, the current millis() time is recorded in a variable and then subtracted from the time. This solved the problem of resetting the time, since there is no way to reset the millis() function. All the values are displayed onto an LCD, and an LED lights when the ultrasonic sensor detects a pull up to alert the user that a pull up has been reached.
+* The ultrasonic sensor would be positioned at the top of the pull up bar and angled so that it only triggers when the user's head reaches the correct height for a pull up
+
+* The heart rate monitor circuit uses a pulse sensor and the pulse sensor Arduino library to keep track of the users BPM. When the users heart rate gets passed the alarm variable, an alarm will sound from the piezo. There is also an LED to show the user's live heart rate. This feature is intended to push for a more safe gym experience by making sure the user's heart rate stays at a safe level. The heart rate monitor would attach via Velcro to the user's finger (or earlobe) prior to beginning the pull up set. 
+
+* The two code segments in this Github run on separate Arduinos. Together they allow for the full functionality of the project. 
