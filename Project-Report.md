@@ -36,8 +36,15 @@
 * Arduino Uno: $5
 * Arduino Mega: $13
 * Ultrasonic sensor: $2
-* resistors/LEDs/Piezo/potentiometer/pushbutton: $2
+* resistors/LEDs/Piezo/potentiometer/push button: $2
 * Heart beat sensor: $10
 * Breadboards: $5
 * LCD display(2): $14
 * TOTAL: $51
+
+###Possible Improvements
+* Displaying the time in minutes and seconds rather than all seconds. Additionally, starting the time at the detection of the first pull up in a set. This could be achieved given more time by adding some code.
+* Adding an alarm clock to go off at a specific time to motivate the user to do their workout. Could be done with a RTC module and additional code.
+* Adding a feature to email or display workout trends. Could be done using a WiFI shield and additional code.
+* Adding a wireless heart rate monitor or building the heart rate monitor into the pull up bar would be less cumbersome than wearing the finger sensor during workouts.
+* Fixing the ultrasonic sensor to stop the problem of it getting stuck in the detected state. More research and experimentation could have solved this problem.
