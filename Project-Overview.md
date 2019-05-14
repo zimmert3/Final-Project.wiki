@@ -25,5 +25,6 @@
 * The ultrasonic sensor would be positioned at the top of the pull up bar and angled so that it only triggers when the user's head reaches the correct height for a pull up
 
 * The heart rate monitor circuit uses a pulse sensor and the pulse sensor Arduino library to keep track of the users BPM. When the users heart rate gets passed the alarm variable, an alarm will sound from the piezo. There is also an LED to show the user's live heart rate. This feature is intended to push for a more safe gym experience by making sure the user's heart rate stays at a safe level. The heart rate monitor would attach via Velcro to the user's finger (or earlobe) prior to beginning the pull up set. 
+![IMG_9974](https://user-images.githubusercontent.com/33844817/57664817-94637b00-75c7-11e9-8a36-76d07bf4965e.jpg)
 
 * The two code segments in this Github run on separate Arduinos. Together they allow for the full functionality of the project. 
