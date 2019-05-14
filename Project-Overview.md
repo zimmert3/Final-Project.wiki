@@ -33,3 +33,11 @@
 * The heart rate sensor sometimes threw very incorrect values, but it ususally stabled out after a minute or two. This is likely due to the relatively cheap nature of the sensor. 
 
 --- Cost ---
+* Arduino Uno: $5
+* Arduino Mega: $13
+* Ultrasonic sensor: $2
+* resistors/LEDs/Piezo/potentiometer/pushbutton: $2
+* Heart beat sensor: $10
+* Breadboards: $5
+* LCD display(2): $14
+* TOTAL: $51
